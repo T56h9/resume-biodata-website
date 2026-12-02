@@ -1,0 +1,283 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Body */
+body {
+    background-color: #f4f7fb;
+    color: #222;
+}
+
+/* Navigation Bar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #14213d;
+    padding: 20px 8%;
+}
+
+.logo {
+    color: white;
+    font-size: 25px;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.navbar ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.navbar ul li a:hover {
+    color: #fca311;
+}
+
+/* Home Section */
+.home {
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.home-content {
+    max-width: 750px;
+}
+
+.home-content h1 {
+    color: #14213d;
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.home-content h2 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.home-content h3 {
+    color: #e76f00;
+    margin-bottom: 20px;
+}
+
+.home-content p {
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    background-color: #14213d;
+    color: white;
+    padding: 12px 25px;
+    margin: 8px;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.btn:hover {
+    background-color: #fca311;
+    color: #14213d;
+}
+
+/* Footer */
+footer {
+    background-color: #14213d;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navbar ul {
+        gap: 15px;
+    }
+
+    .home-content h1 {
+        font-size: 28px;
+    }
+}
+
+/* Resume Page Styling */
+
+.resume-container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 35px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+}
+
+.resume-container h1 {
+    text-align: center;
+    color: #14213d;
+    margin-bottom: 25px;
+}
+
+.resume-container h2 {
+    color: #e76f00;
+    text-align: center;
+}
+
+.contact {
+    text-align: center;
+    margin: 15px 0 25px;
+}
+
+.resume-section {
+    margin: 25px 0;
+}
+
+.resume-section h3 {
+    background-color: #14213d;
+    color: white;
+    padding: 10px;
+    margin-bottom: 12px;
+    border-radius: 5px;
+}
+
+.resume-section p,
+.resume-section li {
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+.resume-section ul {
+    padding-left: 30px;
+}
+
+.resume-section table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.resume-section th,
+.resume-section td {
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: left;
+}
+
+.resume-section th {
+    background-color: #fca311;
+    color: #14213d;
+}
+
+@media (max-width: 600px) {
+    .resume-container {
+        margin: 15px;
+        padding: 18px;
+        overflow-x: auto;
+    }
+}
+
+/* Bio-data Page Styling */
+
+.biodata-container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 35px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+}
+
+.biodata-container h1 {
+    text-align: center;
+    color: #14213d;
+    margin-bottom: 25px;
+}
+
+.profile {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.profile h2 {
+    color: #e76f00;
+    margin-bottom: 8px;
+}
+
+.biodata-section {
+    margin: 25px 0;
+}
+
+.biodata-section h3 {
+    background-color: #14213d;
+    color: white;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+}
+
+.biodata-section table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.biodata-section th,
+.biodata-section td {
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: left;
+}
+
+.biodata-section th {
+    background-color: #fca311;
+    color: #14213d;
+    width: 35%;
+}
+
+.biodata-section p,
+.biodata-section li {
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+.biodata-section ul {
+    padding-left: 30px;
+}
+
+.signature {
+    margin-top: 25px;
+    text-align: right;
+}
+
+@media (max-width: 600px) {
+    .biodata-container {
+        margin: 15px;
+        padding: 18px;
+    }
+
+    .biodata-section table {
+        font-size: 14px;
+    }
+
+    .biodata-section th,
+    .biodata-section td {
+        padding: 8px;
+    }
+}
